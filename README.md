@@ -1,72 +1,39 @@
-<div align="center">
+# Hi, I'm Aditya Agrawal 👋
 
-# Hey there, I'm Aditya Agrawal 👋
-### 🚀 Builder • Open Source Enthusiast • High-Performance Systems
-
-<p align="center">
-  <a href="https://github.com/adityaagrawal04?tab=followers"><img src="https://img.shields.io/github/followers/adityaagrawal04?label=Followers&style=for-the-badge&color=6c5ce7&logo=github" /></a>
-  <a href="https://pypi.org/user/adityaagrawal04"><img src="https://img.shields.io/badge/PyPI-Publisher-blue?style=for-the-badge&logo=pypi&logoColor=white" /></a>
-  <a href="https://github.com/adityaagrawal04/telegram-bulk-uploader"><img src="https://img.shields.io/badge/Featured-Telegram--Uploader-fd79a8?style=for-the-badge&logo=telegram&logoColor=white" /></a>
-</p>
+Builder, digital marketer, and community organizer based in **Nagpur, India**. I build automated media pipelines, local web platforms, and practical CLI tools—turning repetitive workflows into code.
 
 ---
 
-<p align="center">
-  <i>Passionate about engineering fast, fault-tolerant tools, media processing pipelines, and developer-first web apps.</i>
-</p>
+### 🚀 Featured Projects
 
-</div>
-
----
-
-### ⚡ Featured Open Source Projects
-
-| Project | Description | Stack | Status |
-| :--- | :--- | :--- | :--- |
-| **[⚡ Telegram Bulk Uploader](https://github.com/adityaagrawal04/telegram-bulk-uploader)** | **The fastest Telegram uploader on the internet.** 16x parallel MTProto highway (25–50 MB/s), lossless FFmpeg video splitting for >2GB/4GB files, atomic resume ledger, and Arc & Okala-inspired glassmorphic UI. | `Python` `Telethon` `FastAPI` `FFmpeg` | [![PyPI](https://img.shields.io/pypi/v/telegram-bulk-uploader?color=0073b7)](https://pypi.org/project/telegram-bulk-uploader/) |
-| **[📸 GramSort](https://github.com/adityaagrawal04/gramsort)** | Smart media management, categorization, and sorting utility for digital assets and photography. | `Python` `Automation` | Active |
-| **[💼 Job Tracker](https://github.com/adityaagrawal04/Job-Tracker)** | Minimalist dashboard to organize, track, and monitor job applications and recruitment pipeline stages. | `Web` `Productivity` | Active |
+* **[telegram-bulk-uploader](https://github.com/adityaagrawal04/telegram-bulk-uploader)** — Open-source Python CLI tool built with Telethon to reliably batch-upload large media archives (500+ GB of photos and videos) to Telegram.
+* **[GramSort](https://github.com/adityaagrawal04/gramsort)** — Zero-dependency Python tool to organize Instagram data exports and deduplicate media for digital preservation.
+* **[Gemini & Veo Watermark Remover](https://github.com/adityaagrawal04/gemini-veo-watermark-remover)** — Browser-local watermark remover and photo/video EXIF metadata cleaner with batch ZIP export and zero uploads. ([Live Demo](https://gemini-veo-watermark-remover.pages.dev/))
+* **[ClearLayer](https://adityaagrawal04.github.io)** — Homepage for my suite of browser-local image, video, and metadata utilities.
+* **[nagpurkhabar.in](https://nagpurkhabar.in)** — Local news portal powered by an automated ingestion and rewriting pipeline using Ollama (`qwen3:8b`), Supabase, and GitHub Actions.
 
 ---
 
-### 🛠️ Tech Stack & Skills
+### 🛠️ Tools & Stack
 
-```
-  Languages    :: Python, JavaScript, HTML5/CSS3, Bash/PowerShell
-  Frameworks   :: FastAPI, Uvicorn, Telethon, Asyncio
-  Media & Data :: FFmpeg, Cryptg, SQLite / JSON Ledgers
-  DevOps & CI  :: Docker, GitHub Actions CI/CD, Git, Linux / Windows
-  Packaging    :: PyPI (Setuptools, Twine, Build)
-```
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=py,fastapi,git,githubactions,docker,bash,powershell,linux,vscode" alt="Skills" />
-</p>
+| Category | Technologies |
+| :--- | :--- |
+| **Languages & Web** | Python, TypeScript, JavaScript, HTML5/CSS3, Next.js, React, Vite, Node.js |
+| **Data & Infra** | Supabase, Vercel, GitHub Actions, Cloudflare |
+| **Automation & Media** | Telethon, Playwright, FFmpeg, Remotion, Blender |
+| **Local AI & Workflows** | Ollama (`qwen3:8b`), Claude Code, Canva |
 
 ---
 
-### 📊 GitHub Activity & Statistics
+### 🎥 Content & Community
 
-<div align="center">
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=adityaagrawal04&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=adityaagrawal04&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=adityaagrawal04&theme=tokyonight&hide_border=true" width="97%" />
-</p>
-
-</div>
+* **YouTube:** Producing documentaries, historical investigations, and mythology storytelling across *Curiosity Unbound*, *ScrollBreak*, and *Maya Effects*.
+* **Community:** Organizing board game meetups (*Nagpur Board Games Club*) and live open mics, quizzes, and improv nights (*The Stage Nagpur*).
 
 ---
 
-### 🤝 Connect With Me
+### 📫 Connect
 
-- 🌐 **GitHub:** [@adityaagrawal04](https://github.com/adityaagrawal04)
-- 📦 **PyPI:** [telegram-bulk-uploader](https://pypi.org/project/telegram-bulk-uploader/)
-
----
-
-<sub>Copyright © 2026 Aditya Sanjay Agrawal. All rights reserved. See [LICENSE](LICENSE).</sub>
+* **GitHub:** [@adityaagrawal04](https://github.com/adityaagrawal04)
+* **PyPI:** [pypi.org/user/adityaagrawal04](https://pypi.org/user/adityaagrawal04)
+* **Instagram:** [@mraditya.agrawal](https://instagram.com/mraditya.agrawal) · [@eventsinnagpur](https://instagram.com/eventsinnagpur)
