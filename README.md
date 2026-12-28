@@ -1,11 +1,17 @@
 <div align="center">
 
-<!-- Waving Gradient Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:3b4261,100:7aa2f7&height=200&section=header&text=Aditya%20Agrawal&fontSize=56&fontColor=c0caf5&animation=fadeIn&fontAlignY=37&desc=Builder%20%C2%B7%20Digital%20Marketer%20%C2%B7%20Community%20Organizer&descAlignY=59&descSize=18" width="100%" alt="Aditya Agrawal Header" />
+<!-- Clean Typographic Header -->
+<br />
+
+<h1 align="center">Aditya Agrawal</h1>
+
+<p align="center">
+  <b>Builder</b> &nbsp;·&nbsp; <b>Digital Marketer</b> &nbsp;·&nbsp; <b>Community Organizer</b> &nbsp;·&nbsp; Nagpur, India
+</p>
 
 <!-- Animated Typing Tagline -->
 <a href="https://github.com/adityaagrawal04">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=7AA2F7&center=true&vCenter=true&width=640&lines=Automated+media+pipelines+%26+CLI+tools;Privacy-first%2C+browser-local+web+apps;Open-source+Python+packages+on+PyPI;Based+in+Nagpur%2C+India" alt="Typing Tagline" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=2800&pause=900&color=7AA2F7&center=true&vCenter=true&width=520&lines=Automated+media+pipelines+%26+CLI+tools;Privacy-first%2C+browser-local+web+apps;Open-source+Python+packages+on+PyPI" alt="Typing Tagline" />
 </a>
 
 <br />
@@ -148,5 +154,8 @@
   <a href="https://instagram.com/eventsinnagpur"><img src="https://img.shields.io/badge/Instagram-@eventsinnagpur-ff9e64?style=for-the-badge&labelColor=1a1b27&logo=instagram&logoColor=c0caf5" alt="Instagram @eventsinnagpur" /></a>
 </p>
 
-<!-- Waving Footer -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7aa2f7,50:3b4261,100:1a1b27&height=90&section=footer" width="100%" alt="Footer Wave" />
+<br />
+
+<p align="center">
+  <sub>Crafted with code & curiosity · Nagpur, India</sub>
+</p>
