@@ -1,18 +1,9 @@
 <div align="center">
 
-<!-- Clean Typographic Header -->
-<br />
-
-<h1 align="center">Aditya Agrawal</h1>
-
+<!-- Custom Designer Hero Card -->
 <p align="center">
-  <b>Builder</b> &nbsp;·&nbsp; <b>Digital Marketer</b> &nbsp;·&nbsp; <b>Community Organizer</b> &nbsp;·&nbsp; Nagpur, India
+  <img src="./assets/header.svg" width="100%" alt="Aditya Agrawal — Builder, Digital Marketer & Community Organizer" />
 </p>
-
-<!-- Animated Typing Tagline -->
-<a href="https://github.com/adityaagrawal04">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=2800&pause=900&color=7AA2F7&center=true&vCenter=true&width=520&lines=Automated+media+pipelines+%26+CLI+tools;Privacy-first%2C+browser-local+web+apps;Open-source+Python+packages+on+PyPI" alt="Typing Tagline" />
-</a>
 
 <br />
 

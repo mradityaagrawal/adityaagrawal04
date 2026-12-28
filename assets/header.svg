@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f111a"/>
+      <stop offset="55%" stop-color="#151828"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="82%" cy="18%" r="45%">
+      <stop offset="0%" stop-color="#7aa2f7" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#7aa2f7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="18%" cy="95%" r="45%">
+      <stop offset="0%" stop-color="#bb9af7" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#bb9af7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow3" cx="58%" cy="85%" r="35%">
+      <stop offset="0%" stop-color="#2ac3de" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#2ac3de" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="nameGrad" x1="0" y1="0" x2="540" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f5f7ff"/>
+      <stop offset="60%" stop-color="#c0caf5"/>
+      <stop offset="100%" stop-color="#7aa2f7"/>
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7aa2f7" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#7aa2f7" stop-opacity="0.8"/>
+      <stop offset="55%" stop-color="#bb9af7" stop-opacity="0.8"/>
+      <stop offset="80%" stop-color="#2ac3de" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#2ac3de" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#c0caf5" fill-opacity="0.09"/>
+    </pattern>
+    <clipPath id="card">
+      <rect x="1" y="1" width="1198" height="258" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <!-- Base -->
+    <rect width="1200" height="260" fill="url(#bg)"/>
+    <!-- Ambient glows -->
+    <rect width="1200" height="260" fill="url(#glow1)"/>
+    <rect width="1200" height="260" fill="url(#glow2)"/>
+    <rect width="1200" height="260" fill="url(#glow3)"/>
+    <!-- Dot grid -->
+    <rect width="1200" height="260" fill="url(#dots)"/>
+
+    <!-- Subtle top accent hairline -->
+    <rect x="0" y="0" width="1200" height="2.5" fill="url(#accentLine)"/>
+
+    <!-- Right-side minimal terminal / code motif -->
+    <g transform="translate(835, 48)" opacity="0.92">
+      <rect x="0" y="0" width="305" height="164" rx="12" fill="#0b0d14" fill-opacity="0.72" stroke="#30363d" stroke-width="1"/>
+      <rect x="0" y="0" width="305" height="30" rx="12" fill="#1a1b27" fill-opacity="0.7"/>
+      <rect x="0" y="18" width="305" height="12" fill="#1a1b27" fill-opacity="0.7"/>
+      <circle cx="18" cy="15" r="4.5" fill="#f7768e"/>
+      <circle cx="34" cy="15" r="4.5" fill="#e0af68"/>
+      <circle cx="50" cy="15" r="4.5" fill="#9ece6a"/>
+      <text x="278" y="19" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#565f89">profile.ts</text>
+
+      <text x="18" y="56" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#bb9af7">const</text>
+      <text x="60" y="56" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#c0caf5">aditya</text>
+      <text x="110" y="56" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#7dcfff">=</text>
+      <text x="123" y="56" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#c0caf5">{</text>
+
+      <text x="32" y="80" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#7aa2f7">role</text>
+      <text x="62" y="80" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#c0caf5">:</text>
+      <text x="74" y="80" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#9ece6a">'builder &amp; creator'</text>
+      <text x="206" y="80" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#c0caf5">,</text>
+
+      <text x="32" y="102" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#7aa2f7">base</text>
+      <text x="62" y="102" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#c0caf5">:</text>
+      <text x="74" y="102" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#9ece6a">'Nagpur, India'</text>
+      <text x="180" y="102" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#c0caf5">,</text>
+
+      <text x="32" y="124" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#7aa2f7">focus</text>
+      <text x="69" y="124" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#c0caf5">:</text>
+      <text x="81" y="124" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#e0af68">['CLI', 'AI', 'Web']</text>
+
+      <text x="18" y="146" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#c0caf5">};</text>
+    </g>
+
+    <!-- Left-side eyebrow pill -->
+    <g transform="translate(64, 52)">
+      <rect x="0" y="0" width="218" height="28" rx="14" fill="#1a1b27" fill-opacity="0.85" stroke="#30363d" stroke-width="1"/>
+      <circle cx="16" cy="14" r="4" fill="#9ece6a"/>
+      <text x="29" y="18" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1.4" fill="#a9b1d6">NAGPUR, INDIA · OSS</text>
+    </g>
+
+    <!-- Main display name -->
+    <text x="62" y="142" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="60" font-weight="800" letter-spacing="-1.6" fill="url(#nameGrad)">Aditya Agrawal</text>
+
+    <!-- Subtitle -->
+    <text x="64" y="182" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="19" font-weight="500" fill="#a9b1d6">Builder  ·  Digital Marketer  ·  Community Organizer</text>
+
+    <!-- Micro tagline -->
+    <text x="64" y="212" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#7aa2f7">→ Turning repetitive workflows into code, media pipelines &amp; local web apps.</text>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="1" y="1" width="1198" height="258" rx="18" stroke="#30363d" stroke-width="1.2"/>
+</svg>
